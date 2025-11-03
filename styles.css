@@ -1,0 +1,92 @@
+
+.Wrapper{
+    width: 600px;
+    border: 1px solid black;
+    margin: auto;
+    border-radius: 5px; 
+
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+  box-shadow: 4px 4px 8px rgba(0,0,0,0.3);
+}
+
+.header-post{
+    display: flex;
+    justify-content: space-between;
+    padding: 9px;
+
+}
+.icono {
+    font-size: 40px;
+    color: red;
+    padding: 5px;
+}
+.header-text{
+    display: flex;
+    font-size: small;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+}
+h1{
+    font-size: 20px;
+    margin: 0;
+}
+.top{
+    font-size: 15px;
+    margin: 0;
+}
+
+.imagen{
+    border-radius: 5px;
+    object-fit:contain;
+}
+
+.footer-post{
+    border-radius: 5px;
+    padding: 10px
+}
+.iconos-footer{
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    justify-content: space-between;
+    padding: 8px;
+}
+.iconos-left{
+    display: flex;
+}
+.fa-heart:hover {
+ color: gray;
+}
+
+.fa-comment:hover{
+  color: gray;
+}
+.fa-share:hover{
+  color: gray;
+}
+.fa-bookmark:hover{
+  color: gray;
+}
+
+
+.fa-heart:active {
+ color: red;
+}
+
+.fa-comment:active{
+  color: rgb(184, 184, 243);
+}
+.fa-share:active{
+  color: rgb(52, 120, 245);
+}
+.fa-bookmark:active{
+  color: rgb(21, 53, 2);
+}
+
+
+
